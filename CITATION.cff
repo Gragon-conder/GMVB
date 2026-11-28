@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use GMVB, please cite this repository and the associated paper."
+type: software
+title: "GMVB: A Hard-Negative Benchmark for Glacier–Mountain Image Classification"
+version: 1.0.0
+date-released: "2026-11-28"
+license: MIT
+url: "https://github.com/REPLACE_WITH_USERNAME/GMVB"
+authors:
+  - family-names: "Author"
+    given-names: "1"
+    affiliation: "REPLACE_WITH_AFFILIATION"
+  - family-names: "Author"
+    given-names: "2"
+    affiliation: "REPLACE_WITH_AFFILIATION"
+keywords:
+  - glacier classification
+  - mountain classification
+  - hard-negative benchmark
+  - image classification
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "GMVB: A Hard-Negative Benchmark for Glacier–Mountain Image Classification"
+  authors:
+    - family-names: "Author"
+      given-names: "1"
+  year: 2026
+  notes: "Manuscript in preparation. Replace with the final journal reference."

@@ -1,0 +1,7 @@
+{
+  "densenet121": 0.93,
+  "resnet50": 0.92,
+  "efficientnet_b0": 0.92,
+  "convnext_tiny": 0.96,
+  "vit_b_16": 0.95
+}

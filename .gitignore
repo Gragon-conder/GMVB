@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Reconstructed Intel images are local only; raw images are not redistributed.
+data/
+
+# Training artifacts and checkpoints
+outputs/
+*.pt
+*.pth
+*.onnx
+
+# Archives / OS noise
+*.zip
+.DS_Store
+Thumbs.db

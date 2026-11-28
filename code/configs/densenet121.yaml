@@ -1,0 +1,28 @@
+# DenseNet121 baseline
+model_name: densenet121
+data_root: ..
+train_csv: metadata/train.csv
+val_csv: metadata/val.csv
+image_size: 224
+batch_size: 32
+num_workers: 2
+seed: 42
+
+pretrained: true
+freeze_backbone: true
+epochs_head: 8
+epochs_finetune: 30
+
+optimizer: adamw
+lr_head: 0.001
+lr_backbone: 0.0001
+lr_head_finetune: 0.0001
+weight_decay: 0.0001
+scheduler: cosine
+warmup_epochs: 3
+label_smoothing: 0.05
+early_stopping_patience: 5
+
+use_class_weights: true
+use_weighted_sampler: false
+amp: true

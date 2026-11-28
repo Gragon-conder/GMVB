@@ -1,0 +1,11 @@
+﻿model_a,model_b,a_correct_b_wrong,a_wrong_b_correct,acc_a,acc_b,diff_a_minus_b,p_raw,p_holm,significant_holm_0.05
+densenet121,resnet50,4,3,0.93,0.92,0.010000000000000009,1.0,1.0,False
+densenet121,efficientnet_b0,3,2,0.93,0.92,0.010000000000000009,1.0,1.0,False
+densenet121,convnext_tiny,3,6,0.93,0.96,-0.029999999999999916,0.5078125,1.0,False
+densenet121,vit_b_16,2,4,0.93,0.95,-0.019999999999999907,0.6875,1.0,False
+resnet50,efficientnet_b0,5,5,0.92,0.92,0.0,1.0,1.0,False
+resnet50,convnext_tiny,2,6,0.92,0.96,-0.039999999999999925,0.2890625,1.0,False
+resnet50,vit_b_16,1,4,0.92,0.95,-0.029999999999999916,0.375,1.0,False
+efficientnet_b0,convnext_tiny,3,7,0.92,0.96,-0.039999999999999925,0.34375,1.0,False
+efficientnet_b0,vit_b_16,3,6,0.92,0.95,-0.029999999999999916,0.5078125,1.0,False
+convnext_tiny,vit_b_16,3,2,0.96,0.95,0.010000000000000009,1.0,1.0,False
